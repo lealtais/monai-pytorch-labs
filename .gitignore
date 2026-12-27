@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# PyTorch / MONAI weights & logs
+*.pt
+*.pth
+*.ckpt
+*.onnx
+runs/
+logs/
+wandb/
+
+# Medical imaging datasets (avoid committing heavy raw data)
+data/
+datasets/
+*.dcm
+*.nii
+*.nii.gz
+*.mhd
+*.raw
+*.zraw
+*.zip
+*.tar
+*.tar.gz
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
